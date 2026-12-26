@@ -1,0 +1,1 @@
+export {default as successResponse} from "./success.response.js"
